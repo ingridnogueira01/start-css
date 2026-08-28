@@ -1,0 +1,163 @@
+body {
+
+    background-color: #000000;
+
+    color: white;
+
+    font-family: Arial;
+
+    text-align: center;
+
+    margin: 0;
+
+}
+
+
+.topo {
+
+    background-color: #e00000;
+
+    padding: 25px;
+
+}
+
+.topo img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.topo h1 {
+
+    color: #ffe44d;
+
+    font-size: 36px;
+
+}
+
+.topo p {
+
+    color: white;
+
+    font-size: 18px;
+
+}
+
+
+.menu {
+
+    background-color: #111111;
+
+    padding: 20px;
+
+}
+
+.menu a {
+
+    color: #ffe44d;
+
+    text-decoration: none;
+
+    margin: 20px;
+
+}
+
+
+.principal {
+
+    background-color: #222222;
+
+    width: 80%;
+
+    margin: 40px auto;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+}
+
+
+.principal h1 {
+
+    color: #ffe44d;
+
+    font-size: 34px;
+
+}
+
+
+.principal p {
+
+    color: #eeeeee;
+
+    font-size: 18px;
+
+}
+
+
+.linha {
+
+    color: #e00000;
+
+    font-size: 20px;
+
+}
+
+
+.principal img {
+
+    width: 250px;
+
+    height: 250px;
+
+    border-radius: 15px;
+
+    border: 5px solid #ffe44d;
+
+}
+
+
+.principal h2 {
+
+    color: #ff3333;
+
+    font-size: 28px;
+
+}
+
+
+.sobre {
+
+    background-color: #ffe44d;
+
+    padding: 40px;
+
+}
+
+
+.sobre h2 {
+
+    color: #e00000;
+
+}
+
+
+.sobre p {
+
+    color: #111111;
+
+    font-size: 17px;
+
+}
+
+
+.rodape {
+
+    background-color: #e00000;
+
+    color: white;
+
+    padding: 20px;
+
+}
